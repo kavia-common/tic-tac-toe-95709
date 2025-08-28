@@ -1,0 +1,161 @@
+2025-08-28 06:35:49,422 - Knowledge - INFO - Redis support added with prefix knowledge:b3791ti:
+2025-08-28 06:35:49,691 - Knowledge - INFO - load persisted knowledge: begin
+2025-08-28 06:35:49,783 - Knowledge - INFO - load persisted knowledge: end
+2025-08-28 06:35:49,912 - Knowledge - INFO - load persisted docinfo: begin
+2025-08-28 06:35:50,035 - Knowledge - INFO - load persisted docinfo: end
+2025-08-28 06:35:50,153 - Knowledge - INFO - worker kw1 created with dedicated MongoDB connection (total: 1)
+2025-08-28 06:35:50,227 - Knowledge - INFO - knowledge worker kw1 start
+2025-08-28 06:35:50,231 - Knowledge - INFO - worker kw2 created with dedicated MongoDB connection (total: 2)
+2025-08-28 06:35:50,306 - Knowledge - INFO - worker kw1 pull /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/test/tic-tac-toe.spec.js from ingest queue
+2025-08-28 06:35:50,414 - Knowledge - INFO - knowledge worker kw2 start
+2025-08-28 06:35:50,416 - Knowledge - INFO - worker kw3 created with dedicated MongoDB connection (total: 3)
+2025-08-28 06:35:50,542 - Knowledge - INFO - process ingested knowledge for /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/test/tic-tac-toe.spec.js
+2025-08-28 06:35:50,607 - Knowledge - INFO - worker kw2 pull /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/test/setup-mocha.js from ingest queue
+2025-08-28 06:35:50,711 - Knowledge - INFO - knowledge worker kw3 start
+2025-08-28 06:35:50,716 - Knowledge - INFO - worker kw4 created with dedicated MongoDB connection (total: 4)
+2025-08-28 06:35:50,829 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/tic-tac-toe-95709.git:kavia-master
+2025-08-28 06:35:50,936 - Knowledge - INFO - process ingested knowledge for /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/test/setup-mocha.js
+2025-08-28 06:35:51,006 - Knowledge - INFO - worker kw3 pull /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/src/tic-tac-toe.js from ingest queue
+2025-08-28 06:35:51,098 - Knowledge - INFO - knowledge worker kw4 start
+2025-08-28 06:35:51,100 - Knowledge - INFO - worker kw5 created with dedicated MongoDB connection (total: 5)
+2025-08-28 06:35:51,178 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f1a025d3750>
+2025-08-28 06:35:51,362 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/tic-tac-toe-95709.git:kavia-master
+2025-08-28 06:35:51,475 - Knowledge - INFO - process ingested knowledge for /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/src/tic-tac-toe.js
+2025-08-28 06:35:51,561 - Knowledge - INFO - worker kw4 pull /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/postinstall.js from ingest queue
+2025-08-28 06:35:51,649 - Knowledge - INFO - knowledge worker kw5 start
+2025-08-28 06:35:51,651 - Knowledge - INFO - worker kw6 created with dedicated MongoDB connection (total: 6)
+2025-08-28 06:35:51,720 - Knowledge - INFO - persist ingested knowledge for /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/test/tic-tac-toe.spec.js
+2025-08-28 06:35:51,796 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f1a025d3750>
+2025-08-28 06:35:51,897 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/tic-tac-toe-95709.git:kavia-master
+2025-08-28 06:35:52,056 - Knowledge - INFO - process ingested knowledge for /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/postinstall.js
+2025-08-28 06:35:52,126 - Knowledge - INFO - worker kw5 pull /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/package.json from ingest queue
+2025-08-28 06:35:52,208 - Knowledge - INFO - knowledge worker kw6 start
+2025-08-28 06:35:52,210 - Knowledge - INFO - worker kw7 created with dedicated MongoDB connection (total: 7)
+2025-08-28 06:35:52,356 - Knowledge - INFO - adding /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/test/tic-tac-toe.spec.js to ingest queue
+2025-08-28 06:35:52,381 - Knowledge - INFO - persist ingested knowledge for /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/test/setup-mocha.js
+2025-08-28 06:35:52,453 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f1a025d3750>
+2025-08-28 06:35:52,673 - Knowledge - INFO - process ingested knowledge for /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/package.json
+2025-08-28 06:35:52,850 - Knowledge - INFO - knowledge worker kw7 start
+2025-08-28 06:35:52,853 - Knowledge - INFO - worker kw8 created with dedicated MongoDB connection (total: 8)
+2025-08-28 06:35:52,928 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/tic-tac-toe-95709.git:kavia-master
+2025-08-28 06:35:52,929 - Knowledge - INFO - worker kw6 pull /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/webpack.config.js from ingest queue
+2025-08-28 06:35:52,929 - Knowledge - INFO - worker kw1 pull /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/README.md from ingest queue
+2025-08-28 06:35:53,073 - Knowledge - INFO - adding /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/test/setup-mocha.js to ingest queue
+2025-08-28 06:35:53,097 - Knowledge - INFO - persist ingested knowledge for /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/src/tic-tac-toe.js
+2025-08-28 06:35:53,362 - Knowledge - INFO - knowledge worker kw8 start
+2025-08-28 06:35:53,365 - Knowledge - INFO - worker kw9 created with dedicated MongoDB connection (total: 9)
+2025-08-28 06:35:53,443 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f1a025d3750>
+2025-08-28 06:35:54,127 - Knowledge - INFO - persist ingested knowledge for /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/postinstall.js
+2025-08-28 06:35:53,655 - Knowledge - INFO - process ingested knowledge for /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/README.md
+2025-08-28 06:35:53,706 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/tic-tac-toe-95709.git:kavia-master
+2025-08-28 06:35:53,707 - Knowledge - INFO - worker kw7 pull /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/index.js from ingest queue
+2025-08-28 06:35:53,707 - Knowledge - INFO - worker kw2 pull /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/index.html from ingest queue
+2025-08-28 06:35:53,863 - Knowledge - INFO - adding /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/src/tic-tac-toe.js to ingest queue
+2025-08-28 06:35:54,008 - Knowledge - INFO - knowledge worker kw9 start
+2025-08-28 06:35:53,581 - Knowledge - INFO - process ingested knowledge for /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/webpack.config.js
+2025-08-28 06:35:54,409 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f1a025d3750>
+2025-08-28 06:35:54,531 - Knowledge - INFO - process ingested knowledge for /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/index.js
+2025-08-28 06:35:54,643 - Knowledge - INFO - process ingested knowledge for /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/index.html
+2025-08-28 06:35:54,689 - Knowledge - INFO - worker kw8 pull /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/test/tic-tac-toe.spec.js from ingest queue
+2025-08-28 06:35:54,750 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/tic-tac-toe-95709.git:kavia-master
+2025-08-28 06:35:55,295 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f1a025d3750>
+2025-08-28 06:35:54,751 - Knowledge - INFO - adding /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/postinstall.js to ingest queue
+2025-08-28 06:35:54,965 - Knowledge - INFO - persist ingested knowledge for /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/package.json
+2025-08-28 06:35:55,217 - Knowledge - INFO - Thread kw8 - File tic-tac-toe.spec.js - Remaining files in queue: 1
+2025-08-28 06:35:54,751 - Knowledge - INFO - worker kw3 pull /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/test/setup-mocha.js from ingest queue
+2025-08-28 06:35:55,408 - Knowledge - INFO - persist ingested knowledge for /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/README.md
+2025-08-28 06:35:55,498 - Knowledge - INFO - worker kw9 pull /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/src/tic-tac-toe.js from ingest queue
+2025-08-28 06:35:55,499 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/tic-tac-toe-95709.git:kavia-master
+2025-08-28 06:35:55,499 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/tic-tac-toe-95709.git:kavia-master
+2025-08-28 06:35:55,499 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/tic-tac-toe-95709.git:kavia-master
+2025-08-28 06:35:55,500 - Knowledge - INFO - worker kw4 pull /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/postinstall.js from ingest queue
+2025-08-28 06:35:56,280 - Knowledge - INFO - Thread kw4 - File postinstall.js - Remaining files in queue: 0
+2025-08-28 06:35:55,686 - Knowledge - INFO - start ingest for /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/test/tic-tac-toe.spec.js
+2025-08-28 06:35:55,777 - Knowledge - INFO - Thread kw3 - File setup-mocha.js - Remaining files in queue: 0
+2025-08-28 06:35:55,974 - Knowledge - INFO - Thread kw9 - File tic-tac-toe.js - Remaining files in queue: 0
+2025-08-28 06:35:56,047 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f1a025d3750>
+2025-08-28 06:35:56,123 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f1a025d3750>
+2025-08-28 06:35:56,206 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f1a025d3750>
+2025-08-28 06:35:55,666 - Knowledge - INFO - adding /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/package.json to ingest queue
+2025-08-28 06:35:56,372 - Knowledge - INFO - start ingest for /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/postinstall.js
+2025-08-28 06:35:56,568 - Knowledge - INFO - start ingest for /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/test/setup-mocha.js
+2025-08-28 06:35:56,646 - Knowledge - INFO - start ingest for /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/src/tic-tac-toe.js
+2025-08-28 06:35:56,738 - Knowledge - INFO - persist ingested knowledge for /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/webpack.config.js
+2025-08-28 06:35:56,858 - Knowledge - INFO - persist ingested knowledge for /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/index.js
+2025-08-28 06:35:56,942 - Knowledge - INFO - persist ingested knowledge for /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/index.html
+2025-08-28 06:35:57,108 - Knowledge - INFO - worker kw5 pull /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/package.json from ingest queue
+2025-08-28 06:35:57,108 - Knowledge - INFO - adding /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/README.md to ingest queue
+2025-08-28 06:35:57,109 - Knowledge - INFO - Fast-track processing for simple file: /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/postinstall.js
+2025-08-28 06:35:58,089 - Knowledge - INFO - done fast ingest for /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/postinstall.js
+2025-08-28 06:35:57,330 - Knowledge - INFO - Fast-track processing for simple file: /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/src/tic-tac-toe.js
+2025-08-28 06:35:57,892 - Knowledge - INFO - Thread kw5 - File package.json - Remaining files in queue: 0
+2025-08-28 06:35:57,225 - Knowledge - INFO - Fast-track processing for simple file: /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/test/setup-mocha.js
+2025-08-28 06:35:58,203 - Knowledge - INFO - process ingested knowledge for /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/postinstall.js
+2025-08-28 06:35:58,231 - Knowledge - INFO - worker kw1 pull /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/README.md from ingest queue
+2025-08-28 06:35:58,231 - Knowledge - INFO - adding /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/index.js to ingest queue
+2025-08-28 06:35:58,276 - Knowledge - INFO - done fast ingest for /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/src/tic-tac-toe.js
+2025-08-28 06:35:58,373 - Knowledge - INFO - start ingest for /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/package.json
+2025-08-28 06:35:58,450 - Knowledge - INFO - done fast ingest for /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/test/setup-mocha.js
+2025-08-28 06:35:58,611 - Knowledge - INFO - Thread kw1 - File README.md - Remaining files in queue: 0
+2025-08-28 06:35:58,689 - Knowledge - INFO - adding /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/webpack.config.js to ingest queue
+2025-08-28 06:35:58,794 - Knowledge - INFO - process ingested knowledge for /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/src/tic-tac-toe.js
+2025-08-28 06:35:58,896 - Knowledge - INFO - Fast-track processing for simple file: /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/package.json
+2025-08-28 06:35:58,980 - Knowledge - INFO - process ingested knowledge for /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/test/setup-mocha.js
+2025-08-28 06:35:59,035 - Knowledge - INFO - start ingest for /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/README.md
+2025-08-28 06:35:59,158 - Knowledge - INFO - adding /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/index.html to ingest queue
+2025-08-28 06:35:59,350 - Knowledge - INFO - done fast ingest for /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/package.json
+2025-08-28 06:35:59,554 - Knowledge - INFO - Fast-track processing for simple file: /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/README.md
+2025-08-28 06:35:59,633 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/tic-tac-toe-95709.git:kavia-master
+2025-08-28 06:35:59,956 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f1a025d3750>
+2025-08-28 06:35:59,634 - Knowledge - INFO - worker kw6 pull /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/webpack.config.js from ingest queue
+2025-08-28 06:35:59,635 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/tic-tac-toe-95709.git:kavia-master
+2025-08-28 06:35:59,635 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/tic-tac-toe-95709.git:kavia-master
+2025-08-28 06:35:59,635 - Knowledge - INFO - worker kw2 pull /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/index.html from ingest queue
+2025-08-28 06:35:59,744 - Knowledge - INFO - process ingested knowledge for /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/package.json
+2025-08-28 06:35:59,843 - Knowledge - INFO - done fast ingest for /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/README.md
+2025-08-28 06:36:00,662 - Knowledge - INFO - process ingested knowledge for /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/README.md
+2025-08-28 06:36:00,062 - Knowledge - INFO - persist ingested knowledge for /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/postinstall.js
+2025-08-28 06:36:00,188 - Knowledge - INFO - Thread kw6 - File webpack.config.js - Remaining files in queue: 0
+2025-08-28 06:36:00,291 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f1a025d3750>
+2025-08-28 06:36:00,390 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f1a025d3750>
+2025-08-28 06:36:00,493 - Knowledge - INFO - Thread kw2 - File index.html - Remaining files in queue: 0
+2025-08-28 06:36:00,573 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/tic-tac-toe-95709.git:kavia-master
+2025-08-28 06:35:59,634 - Knowledge - INFO - worker kw7 pull /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/index.js from ingest queue
+2025-08-28 06:36:00,781 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/tic-tac-toe-95709.git:kavia-master
+2025-08-28 06:36:00,967 - Knowledge - INFO - start ingest for /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/webpack.config.js
+2025-08-28 06:36:01,051 - Knowledge - INFO - persist ingested knowledge for /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/test/setup-mocha.js
+2025-08-28 06:36:01,150 - Knowledge - INFO - persist ingested knowledge for /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/src/tic-tac-toe.js
+2025-08-28 06:36:01,287 - Knowledge - INFO - start ingest for /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/index.html
+2025-08-28 06:36:01,393 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f1a025d3750>
+2025-08-28 06:36:01,526 - Knowledge - INFO - Thread kw7 - File index.js - Remaining files in queue: 0
+2025-08-28 06:36:01,656 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f1a025d3750>
+2025-08-28 06:36:01,894 - Knowledge - INFO - Fast-track processing for simple file: /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/webpack.config.js
+2025-08-28 06:36:02,290 - Knowledge - INFO - persist ingested knowledge for /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/package.json
+2025-08-28 06:36:02,404 - Knowledge - INFO - start ingest for /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/index.js
+2025-08-28 06:36:02,499 - Knowledge - INFO - persist ingested knowledge for /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/README.md
+2025-08-28 06:36:02,588 - Knowledge - INFO - done fast ingest for /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/webpack.config.js
+2025-08-28 06:36:02,983 - Knowledge - INFO - process ingested knowledge for /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/webpack.config.js
+2025-08-28 06:36:03,084 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/tic-tac-toe-95709.git:kavia-master
+2025-08-28 06:36:03,172 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f1a025d3750>
+2025-08-28 06:36:03,262 - Knowledge - INFO - persist ingested knowledge for /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/webpack.config.js
+2025-08-28 06:36:03,889 - Knowledge - INFO - done ingest for /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/index.html
+2025-08-28 06:36:03,956 - Knowledge - INFO - done ingest for /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/test/tic-tac-toe.spec.js
+2025-08-28 06:36:03,998 - Knowledge - INFO - process ingested knowledge for /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/index.html
+2025-08-28 06:36:04,099 - Knowledge - INFO - process ingested knowledge for /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/test/tic-tac-toe.spec.js
+2025-08-28 06:36:04,177 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/tic-tac-toe-95709.git:kavia-master
+2025-08-28 06:36:04,256 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/tic-tac-toe-95709.git:kavia-master
+2025-08-28 06:36:04,327 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f1a025d3750>
+2025-08-28 06:36:04,419 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f1a025d3750>
+2025-08-28 06:36:04,539 - Knowledge - INFO - persist ingested knowledge for /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/index.html
+2025-08-28 06:36:04,650 - Knowledge - INFO - persist ingested knowledge for /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/test/tic-tac-toe.spec.js
+2025-08-28 06:36:05,770 - Knowledge - INFO - persist search terms embedding for test/tic-tac-toe.spec.js
+2025-08-28 06:36:05,923 - Knowledge - INFO - done ingest for /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/index.js
+2025-08-28 06:36:06,029 - Knowledge - INFO - process ingested knowledge for /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/index.js
+2025-08-28 06:36:06,117 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/tic-tac-toe-95709.git:kavia-master
+2025-08-28 06:36:06,196 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f1a025d3750>
+2025-08-28 06:36:06,288 - Knowledge - INFO - persist ingested knowledge for /app/data/rdk7542/95709/b3791ti/tic-tac-toe-95709/index.js
+2025-08-28 06:36:06,664 - Knowledge - INFO - persist search terms embedding for index.js
+2025-08-28 06:36:06,781 - Knowledge - INFO - Knowledge creation complete
+2025-08-28 06:36:06,903 - Knowledge - INFO - Updating org costs, total cost: 0.0086342
+2025-08-28 06:36:07,358 - Knowledge - INFO - Saving knowledge to Redis...
+2025-08-28 06:36:07,483 - Knowledge - INFO - Knowledge saved to Redis successfully
